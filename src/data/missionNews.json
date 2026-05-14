@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "date": "2026-04-01T06:35:00Z",
+    "title": "Artemis II Launches Successfully from KSC Launch Complex 39B",
+    "content": "The Space Launch System rocket carrying the Orion spacecraft and four crew members lifted off at 06:35 UTC from Kennedy Space Center. Jebediah Kerman, serving as mission commander, was heard saying 'Yeeha!' over the comms approximately 0.3 seconds after ignition. All four solid rocket boosters separated nominally. The crew reported no anomalies, though Bill Kerman did briefly panic when he thought he left the VAB lights on.",
+    "category": "Launch",
+    "author": "KSC Public Affairs"
+  },
+  {
+    "id": 2,
+    "date": "2026-04-01T09:12:00Z",
+    "title": "Trans-Lunar Injection Burn Confirmed — Orion En Route to the Moon",
+    "content": "The Interim Cryogenic Propulsion Stage completed a 351-second TLI burn at 09:12 UTC, placing Orion on a free-return trajectory around the Moon. Flight Director Gene Kerman confirmed the burn was within 0.4 m/s of nominal. Valentina Kerman, serving as pilot, described the view of Earth from 3,000 km altitude as 'absolutely worth the paperwork.'",
+    "category": "Manoeuvre",
+    "author": "Flight Operations"
+  },
+  {
+    "id": 3,
+    "date": "2026-04-01T14:00:00Z",
+    "title": "Crew Completes First Manual Piloting Demonstration",
+    "content": "Commander Jebediah Kerman manually flew Orion through a series of attitude manoeuvres to verify the spacecraft's handling characteristics. The test lasted 47 minutes. Jeb reportedly attempted an unauthorised barrel roll at the 23-minute mark, which Mission Control declined to log officially. All systems nominal.",
+    "category": "Operations",
+    "author": "Flight Operations"
+  },
+  {
+    "id": 4,
+    "date": "2026-04-02T08:30:00Z",
+    "title": "Flight Day 2: Crew Conducts Deep Space Medical Checks",
+    "content": "Mission Specialist Bob Kerman completed the first round of deep-space biomedical monitoring. All crew members reported nominal health status. Bob noted mild space adaptation syndrome, which he described as 'exactly like the time Jeb flew the Mun lander upside down.' The crew also completed a scheduled inspection of the European Service Module solar arrays.",
+    "category": "Health & Science",
+    "author": "KSC Medical"
+  },
+  {
+    "id": 5,
+    "date": "2026-04-02T16:45:00Z",
+    "title": "Orion Performs Mid-Course Correction Burn",
+    "content": "A 12-second mid-course correction burn was executed at 16:45 UTC to refine Orion's trajectory. The burn was so precise that Flight Dynamics Officer Wernher Kerman reportedly had nothing to do for the rest of the shift and spent it reorganising the snack drawer in Mission Control.",
+    "category": "Manoeuvre",
+    "author": "Flight Operations"
+  },
+  {
+    "id": 6,
+    "date": "2026-04-03T10:00:00Z",
+    "title": "Flight Day 3: Crew Dons Suits, Readies for Lunar Flyby",
+    "content": "The Artemis II crew donned their Orion Crew Survival System suits in preparation for the lunar flyby phase. Valentina Kerman completed suit checks for all four crew members in record time. Jebediah was found to have packed an extra bag of snacks inside his helmet, which was confiscated by Mission Control under Regulation 7.4.2 (No Snacks in Helmets).",
+    "category": "Operations",
+    "author": "Crew Systems"
+  },
+  {
+    "id": 7,
+    "date": "2026-04-03T22:15:00Z",
+    "title": "Orion Reaches Closest Lunar Approach — 8,900 km from the Surface",
+    "content": "At 22:15 UTC, Orion reached its closest point to the lunar surface at approximately 8,900 km altitude, completing the distant retrograde orbit insertion. The crew captured high-resolution imagery of the Mun's far side. Jebediah attempted to name a crater after himself; the International Astronomical Union has been notified.",
+    "category": "Milestone",
+    "author": "Science Team"
+  },
+  {
+    "id": 8,
+    "date": "2026-04-04T05:30:00Z",
+    "title": "Flight Day 4: Deep Space EVA Preparation Begins",
+    "content": "Mission Specialists Valentina Kerman and Bob Kerman began pre-breathe protocols for the mission's planned deep-space EVA. This will be the first crewed EVA beyond low Earth orbit since Apollo 17. Bill Kerman, who is not scheduled for the EVA, has reportedly been staring out the window for six hours straight and has not blinked.",
+    "category": "EVA",
+    "author": "EVA Operations"
+  },
+  {
+    "id": 9,
+    "date": "2026-04-04T14:00:00Z",
+    "title": "Historic Deep Space EVA Completed — First Since Apollo Era",
+    "content": "Valentina Kerman and Bob Kerman completed a 2-hour 14-minute EVA at an altitude of approximately 70,000 km above Earth, the farthest any Kerbal has ever ventured outside a spacecraft. Valentina described the experience as 'terrifying and perfect.' Bob described it as 'fine, I guess.' Both crew members returned safely to the airlock. Jebediah was not permitted to join the EVA after the barrel roll incident.",
+    "category": "EVA",
+    "author": "EVA Operations"
+  },
+  {
+    "id": 10,
+    "date": "2026-04-05T09:00:00Z",
+    "title": "Flight Day 5: Correction Burn Targets Re-entry Corridor",
+    "content": "A 47-second correction burn was executed to precisely target Orion's re-entry corridor. The burn placed the spacecraft on a trajectory for splashdown in the Pacific Ocean on April 10. Flight Director Gene Kerman confirmed the burn was nominal and that the crew was in good spirits, having just won a game of zero-gravity chess against Mission Control.",
+    "category": "Manoeuvre",
+    "author": "Flight Operations"
+  },
+  {
+    "id": 11,
+    "date": "2026-04-05T18:30:00Z",
+    "title": "Anomaly Report: Toilet Sensor Malfunction on Day 5",
+    "content": "A minor sensor anomaly was detected in the Orion waste management system at 18:30 UTC. The crew isolated the fault to a faulty pressure transducer. Bill Kerman repaired the unit in 22 minutes using a spare from the maintenance kit and what he described as 'a lot of optimism.' The system is now fully operational. Mission Control has updated the anomaly log and moved on.",
+    "category": "Anomaly",
+    "author": "Systems Engineering"
+  },
+  {
+    "id": 12,
+    "date": "2026-04-06T07:00:00Z",
+    "title": "Flight Day 6: Crew Conducts Earth Observation Science Package",
+    "content": "The crew activated the Earth Observation Science Package, capturing multispectral imagery of the Kerbin coastline and atmospheric limb. The data will be downlinked to the KSC Science Directorate for analysis. Jebediah spent most of the session trying to spot his house from orbit. He claims he found it. Mission Control has not confirmed this.",
+    "category": "Health & Science",
+    "author": "Science Team"
+  },
+  {
+    "id": 13,
+    "date": "2026-04-07T11:00:00Z",
+    "title": "Flight Day 7: Orion Crosses 100,000 km Return Threshold",
+    "content": "Orion crossed the 100,000 km mark on its return trajectory at 11:00 UTC. The spacecraft is now decelerating under Earth's gravitational influence. All systems remain nominal. The crew held a brief ceremony to mark the occasion, which involved floating a small flag in the cabin and Jebediah attempting to do a backflip in microgravity. He succeeded on the third attempt.",
+    "category": "Milestone",
+    "author": "Flight Operations"
+  },
+  {
+    "id": 14,
+    "date": "2026-04-08T15:00:00Z",
+    "title": "Flight Day 8: Final Systems Check Before Re-entry Phase",
+    "content": "The crew completed a comprehensive systems check of all Orion subsystems in preparation for the re-entry phase. Bill Kerman signed off on 47 individual system checks, a personal record. Valentina Kerman completed a final review of re-entry procedures. The crew reported all systems nominal and morale high, despite Jebediah having eaten the last of the snacks on Day 6.",
+    "category": "Operations",
+    "author": "Crew Systems"
+  },
+  {
+    "id": 15,
+    "date": "2026-04-09T08:00:00Z",
+    "title": "Flight Day 9: Crew Prepares for Splashdown — Final Sleep Period",
+    "content": "The Artemis II crew entered their final scheduled sleep period before re-entry. Mission Control maintained a quiet communications period from 08:00 to 16:00 UTC. Recovery forces are pre-positioned in the Pacific Ocean. The USS Kerbal Endeavour recovery ship is on station. Weather conditions at the splashdown zone are nominal.",
+    "category": "Operations",
+    "author": "Recovery Operations"
+  },
+  {
+    "id": 16,
+    "date": "2026-04-09T20:00:00Z",
+    "title": "Orion Separates from European Service Module",
+    "content": "At 20:00 UTC, the Orion crew module separated from the European Service Module, which will burn up on re-entry. The crew module is now configured for atmospheric entry. Jebediah Kerman confirmed separation with the words 'See you on the other side, ESM. You were a good module.' Mission Control confirmed nominal separation.",
+    "category": "Manoeuvre",
+    "author": "Flight Operations"
+  },
+  {
+    "id": 17,
+    "date": "2026-04-10T06:22:00Z",
+    "title": "Orion Enters Earth's Atmosphere — Skip Re-entry Begins",
+    "content": "Orion entered Earth's atmosphere at 06:22 UTC, beginning the skip re-entry manoeuvre. The spacecraft briefly skipped off the upper atmosphere before descending for final re-entry. Peak heating was recorded at 2,760°C on the heat shield. The crew experienced approximately 4.3 Gs of deceleration. Jebediah reportedly gave a thumbs up at 4.1 Gs.",
+    "category": "Re-entry",
+    "author": "Flight Operations"
+  },
+  {
+    "id": 18,
+    "date": "2026-04-10T06:48:00Z",
+    "title": "SPLASHDOWN CONFIRMED — Artemis II Crew Returns Safely",
+    "content": "Orion splashed down in the Pacific Ocean at 06:48 UTC, approximately 3 km from the USS Kerbal Endeavour. All four crew members are confirmed safe and in good health. Recovery divers reached the capsule within 8 minutes. Jebediah Kerman's first words upon opening the hatch were reported as 'Can we go again?' The mission lasted 9 days, 2 hours, and 13 minutes.",
+    "category": "Recovery",
+    "author": "Recovery Operations"
+  },
+  {
+    "id": 19,
+    "date": "2026-04-10T10:00:00Z",
+    "title": "Post-Mission Press Conference: Crew Reflects on Historic Journey",
+    "content": "The Artemis II crew held a press conference aboard the USS Kerbal Endeavour. Commander Jebediah Kerman described the mission as 'the best thing I have ever done, and I once flew a rocket into the sun on purpose.' Valentina Kerman thanked the 50,000 KSC employees who supported the mission. Bob Kerman said he was 'glad to be back.' Bill Kerman cried.",
+    "category": "Recovery",
+    "author": "KSC Public Affairs"
+  },
+  {
+    "id": 20,
+    "date": "2026-04-11T14:00:00Z",
+    "title": "Artemis III Planning Begins — Lunar Landing Target Set for 2027",
+    "content": "Following the success of Artemis II, KSC Director Wernher Kerman announced that Artemis III planning has formally begun, targeting a crewed lunar landing in late 2027. The mission will use the Human Landing System to place two Kerbals on the lunar surface for the first time. Jebediah Kerman has already submitted his crew application. It was the first application received. It was submitted before the announcement was finished.",
+    "category": "Announcement",
+    "author": "KSC Director's Office"
+  }
+]
